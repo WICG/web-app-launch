@@ -526,9 +526,11 @@
             The {{LaunchQueue/setConsumer(consumer)}} method steps are:
           </p>
           <ol class="algorithm">
-            <li>Set the [=assigned launch consumer=] to |consumer|.
+            <li>Set <a data-cite="webidl#this">this</a>'s [=assigned launch consumer=]
+                to |consumer|.
             </li>
-            <li>Run the steps to [=process unconsumed launch params=].
+            <li>Run the steps to [=process unconsumed launch params=] given
+                <a data-cite="webidl#this">this</a>.
             </li>
           </ol>
         </section>
