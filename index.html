@@ -310,7 +310,7 @@
           <li>Assert: |params|.{{LaunchParams/targetURL}} is [=manifest/within
               scope=] of |manifest|.
           </li>
-          <li>Set |application context| to the result of running the steps to
+          <li>Let |application context| be the result of running the steps to
               [=prepare an application context=] passing |manifest|, |params|
               and |POST resource|.
           </li>
@@ -326,6 +326,7 @@
                 the newly appended {{LaunchParams}}.
               </p>
           </li>
+          <li>Return |application context|.</li>
         </ol>
         <p>
           The steps to <dfn>prepare an application context</dfn> are given by
